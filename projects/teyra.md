@@ -34,4 +34,4 @@ Each step is a node on a canvas. There are nine types, including a *refine* loop
 
 Teyra is where people *design* governed work; the MachinaOS Harness is where mine *runs*. They meet at the approval: when the harness needs a decision, I can give it from Teyra.
 
-**[See the illustrated demo](https://teyra.it/demo)** · **[Back to the harness](../README.md)**
+**[Read the deck](../decks/teyra.pdf)** (PDF) · **[See the illustrated demo](https://teyra.it/demo)** · **[Back to the harness](../README.md)**
